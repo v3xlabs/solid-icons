@@ -54,6 +54,7 @@ export const NORMALIZE_PACK: Record<string, string> = {
   TB: "tb",
   RI: "ri",
   FI: "fi",
+  LU: "lu",
 };
 
 export const NORMALIZE_FILE_NAME = {

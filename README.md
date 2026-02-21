@@ -27,7 +27,7 @@ Modern solution for use icons on SolidJS
 
 ## ✨ Features
 
-- [17 Icon packs](#-included-icons-pack) totally ready to use.
+- [18 Icon packs](#-included-icons-pack) totally ready to use.
 - Compatible with [Solid Start](https://github.com/solidjs/solid-start) static generation and SSR.
 - Tree shakeable: What you take is what you get.
 - [Customizable](#%EF%B8%8F-configuration) - receive props to extend their usefulness.
@@ -101,6 +101,7 @@ const iconContent = {
 | [css.gg](https://github.com/astrit/css.gg)                                | [MIT](https://opensource.org/licenses/MIT)                              | 2.1.4   | cg           |
 | [Tabler Icons](https://github.com/tabler/tabler-icons)                    | [MIT](https://opensource.org/licenses/MIT)                              | 3.36.0  | tb           |
 | [Github Octicons](https://github.com/primer/octicons)                     | [MIT](https://opensource.org/licenses/MIT)                              | 19.21.1 | oc           |
+| [Lucide](https://lucide.dev/)                                         | [ISC](https://github.com/lucide-icons/lucide/blob/main/LICENSE)                           | 0.575.0 | lu           |
 | [Material Design Icons](https://github.com/marella/material-design-icons) | [Apache License Version 2.0](http://www.apache.org/licenses/)           | 19.21.1 | md           |
 
 ## ⚙️ Configuration

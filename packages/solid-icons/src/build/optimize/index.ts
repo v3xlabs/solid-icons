@@ -37,6 +37,7 @@ export async function optimizeContents(
   switch (shortName) {
     case NORMALIZE_PACK.TB:
     case NORMALIZE_PACK.FI:
+    case NORMALIZE_PACK.LU:
       optimizedFile = optimize(contents, preserveStrokeConfig);
       break;
     case NORMALIZE_PACK.HI:

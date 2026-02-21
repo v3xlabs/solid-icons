@@ -1,5 +1,13 @@
 [
   {
+    "shortName": "lu",
+    "packName": "Lucide",
+    "license": "ISC",
+    "url": "https://github.com/lucide-icons/lucide",
+    "path": "./src/icons/lucide/icons",
+    "folderName": "lucide"
+  },
+  {
     "shortName": "ai",
     "packName": "Ant Design Icons",
     "license": "MIT",

@@ -49,3 +49,6 @@
 [submodule "src/icons/material-design-icons"]
 	path = packages/solid-icons/src/icons/material-design-icons
 	url = https://github.com/marella/material-design-icons
+[submodule "src/icons/lucide"]
+	path = packages/solid-icons/src/icons/lucide
+	url = https://github.com/lucide-icons/lucide

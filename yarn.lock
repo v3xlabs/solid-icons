@@ -6257,7 +6257,7 @@ solid-icons@1.1.0:
   integrity sha512-IesTfr/F1ElVwH2E1110s2RPXH4pujKfSs+koT8rwuTAdleO5s26lNSpqJV7D1+QHooJj18mcOiz2PIKs0ic+A==
 
 "solid-icons@file:packages/solid-icons/dist":
-  version "1.2.0"
+  version "0.0.0"
 
 solid-js@1.7.0:
   version "1.7.0"
